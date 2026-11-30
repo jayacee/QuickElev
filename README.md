@@ -36,17 +36,17 @@ Since many PPL processes run under ```NT AUTHORITY\SYSTEM```, this also allows a
 
 Despite this, PPL processes are still user-mode processes and as such, can't interact with the kernel[^source6]. Additionally, when a token is cloned, its PPL protection is taken away.
 
-[^source1]: Mitall Uday (2025). *Quick introduction to Protected Processes and Protected Process Light for red team professionals*. [Blog Post]((https://www.100daysofredteam.com/p/quick-introduction-to-protected-processes-protected-process-light-red-team))
+[^source1]: Mitall Uday (2025). *Quick introduction to Protected Processes and Protected Process Light for red team professionals*. [Blog Post](https://www.100daysofredteam.com/p/quick-introduction-to-protected-processes-protected-process-light-red-team)
 
-[^source2]: Microsoft (2022). *Protecting anti-malware services*. [Official Documentation]((https://learn.microsoft.com/en-us/windows/win32/services/protecting-anti-malware-services-))
+[^source2]: Microsoft (2022). *Protecting anti-malware services*. [Official Documentation](https://learn.microsoft.com/en-us/windows/win32/services/protecting-anti-malware-services-)
 
-[^source3]: Mark Russinovich (2026). *Process Explorer v17.21*. [SysInternals Tool]((https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer))
+[^source3]: Mark Russinovich (2026). *Process Explorer v17.21*. [SysInternals Tool](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer)
 
-[^source4]: Microsoft (2025). *Process Security and Access Rights*. [Official Documentation]((https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights))
+[^source4]: Microsoft (2025). *Process Security and Access Rights*. [Official Documentation](https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights)
 
-[^source5]: Microsoft (2025). *DACLs and ACEs*. [Official Documentation]((https://learn.microsoft.com/en-us/windows/win32/secauthz/dacls-and-aces))
+[^source5]: Microsoft (2025). *DACLs and ACEs*. [Official Documentation](https://learn.microsoft.com/en-us/windows/win32/secauthz/dacls-and-aces)
 
-[^source6]: Microsoft (2025). *Protected Process Light*. [Official Documentation]((https://www.bordergate.co.uk/process-protection-light/))
+[^source6]: Microsoft (2025). *Protected Process Light*. [Official Documentation](https://www.bordergate.co.uk/process-protection-light/)
 
 
 
