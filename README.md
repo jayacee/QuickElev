@@ -5,9 +5,9 @@ Works by cloning the tokens of Protected Process Light (PPL) processes.
 
 ## Deep Dive
 
-Windows processes that need to be protected from injection, virtual memory dumping, or other techniques that may lead to a compromise in confidentiality or integrity are given a Protected Process (PP) designation.[^source1] Starting with Windows 8.1, a new type of PP level was introduced specifically for third-party antimalware solutions, since these were a "frequent target of malware".[^source2]
+Windows processes that need to be protected from injection, virtual memory dumping, or other techniques that may lead to a compromise in confidentiality or integrity are given a Protected Process (PP) designation.[^source1] Starting with Windows 8.1, a new type of PP level was introduced specifically for third-party antimalware solutions, since these were a "frequent target of malware", showing the great importance of these protection levels.[^source2]
 
-A few notable Windows processes run under a light, less restrictive version of PP. Namely, ```services.exe```, ```svchost.exe```, ```wininit.exe``` and others. These all run under the ```NT AUTHORITY\SYSTEM``` account. 
+Process Protection Light (PPL) is a lower level of PP, but it protects many important Windows processes. Namely, ```services.exe```, ```svchost.exe```, ```wininit.exe``` and others. These all run under the ```NT AUTHORITY\SYSTEM``` account. 
 
 This was discovered with Windows' ProcessExplorer tool. [^source3]
 
